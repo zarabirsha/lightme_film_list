@@ -2700,5 +2700,125 @@
         "type": 2,
         "iso": 200,
         "whiteBalance": 1
+    },
+    {
+        "id": 271,
+        "longname": "Lost in Tokyo 500",
+        "shortname": "LIT500",
+        "factor": 1,
+        "make": "Camdi",
+        "type": 2,
+        "iso": 500,
+        "whiteBalance": 2
+    },
+    {
+        "id": 272,
+        "longname": "Before Sunset 250",
+        "shortname": "BS250",
+        "factor": 1,
+        "make": "Camdi",
+        "type": 2,
+        "iso": 250,
+        "whiteBalance": 1
+    },
+    {
+        "id": 273,
+        "longname": "Ektachrome E100VS",
+        "shortname": "E100VS",
+        "factor": 1,
+        "make": "Kodak",
+        "type": 3,
+        "iso": 100,
+        "whiteBalance": 1
+    },
+    {
+        "id": 274,
+        "longname": "SantaColor 800",
+        "shortname": "SC800",
+        "factor": 1,
+        "make": "Santa",
+        "type": 2,
+        "iso": 800,
+        "whiteBalance": 1
+    },
+    {
+        "id": 275,
+        "longname": "SantaColor 100",
+        "shortname": "SC100",
+        "factor": 1,
+        "make": "Santa",
+        "type": 2,
+        "iso": 100,
+        "whiteBalance": 1
+    },
+    {
+        "id": 276,
+        "longname": "Santa Rae 1000",
+        "shortname": "RAE1000",
+        "factor": 1,
+        "make": "Santa",
+        "type": 1,
+        "iso": 1000,
+        "whiteBalance": 1
+    },
+    {
+        "id": 277,
+        "longname": "Santa Raw 125",
+        "shortname": "RAW125",
+        "factor": 1,
+        "make": "Santa",
+        "type": 1,
+        "iso": 125,
+        "whiteBalance": 1
+    },
+    {
+        "id": 278,
+        "longname": "Kiki Pan 320",
+        "shortname": "KIKI320",
+        "factor": 1,
+        "make": "Camera Film Photo",
+        "type": 1,
+        "iso": 320,
+        "whiteBalance": 1
+    },
+    {
+        "id": 279,
+        "longname": "FP-100C",
+        "shortname": "FP100C",
+        "factor": 1,
+        "make": "Fujifilm",
+        "type": 5,
+        "iso": 100,
+        "whiteBalance": 1
+    },
+    {
+        "id": 280,
+        "longname": "FP-100B",
+        "shortname": "FP100B",
+        "factor": 1,
+        "make": "Fujifilm",
+        "type": 6,
+        "iso": 100,
+        "whiteBalance": 1
+    },
+    {
+        "id": 281,
+        "longname": "FP-3000B",
+        "shortname": "FP3000B",
+        "factor": 1,
+        "make": "Fujifilm",
+        "type": 6,
+        "iso": 3000,
+        "whiteBalance": 1
+    },
+    {
+        "id": 282,
+        "longname": "Amber T200",
+        "shortname": "AT200",
+        "factor": 1,
+        "make": "RETO",
+        "type": 2,
+        "iso": 200,
+        "whiteBalance": 2
     }
 ]
